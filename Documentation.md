@@ -69,7 +69,7 @@ This page documents the CSAF folder structure in use and specifies which files a
 │   │   ├── changes.csv
 │   │   ├── csaf-feed-tlp-red.json
 │   │   └── index.txt
-│   ├── service.json.                  # PUBLIC
+│   ├── service.json                   # PUBLIC
 │   └── white                          # PUBLIC
 │       ├── 2018
 │       │   ├── white_3.json

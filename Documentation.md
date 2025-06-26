@@ -2,10 +2,11 @@
 This page documents the CSAF folder structure in use and specifies which files are publicly accessible and which are protected. The files can also be found in the distribution repository at https://github.com/csaf-testsuite/distribution/tree/Providerstructure.
 
 # Folder structure
+
 ```
 .
 ├── csaf
-│   ├── amber
+│   ├── amber                          # PROTECTED
 │   │   ├── 2018
 │   │   │   ├── amber_3.json
 │   │   │   ├── amber_3.json.asc
@@ -25,7 +26,7 @@ This page documents the CSAF folder structure in use and specifies which files a
 │   │   ├── changes.csv
 │   │   ├── csaf-feed-tlp-amber.json
 │   │   └── index.txt
-│   ├── green
+│   ├── green                           # PUBLIC
 │   │   ├── 2018
 │   │   │   ├── green_3.json
 │   │   │   ├── green_3.json.asc
@@ -47,8 +48,8 @@ This page documents the CSAF folder structure in use and specifies which files a
 │   │   └── index.txt
 │   ├── openpgp
 │   │   └── publickey.asc
-│   ├── provider-metadata.json
-│   ├── red
+│   ├── provider-metadata.json        # PUBLIC
+│   ├── red                           # PROTECTED
 │   │   ├── 2018
 │   │   │   ├── red_3.json
 │   │   │   ├── red_3.json.asc
@@ -68,8 +69,8 @@ This page documents the CSAF folder structure in use and specifies which files a
 │   │   ├── changes.csv
 │   │   ├── csaf-feed-tlp-red.json
 │   │   └── index.txt
-│   ├── service.json
-│   └── white
+│   ├── service.json.                  # PUBLIC
+│   └── white                          # PUBLIC
 │       ├── 2018
 │       │   ├── white_3.json
 │       │   ├── white_3.json.asc
@@ -89,5 +90,5 @@ This page documents the CSAF folder structure in use and specifies which files a
 │       ├── changes.csv
 │       ├── csaf-feed-tlp-white.json
 │       └── index.txt
-└── security.txt
+└── security.txt                       # PUBLIC
 ```

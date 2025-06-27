@@ -26,7 +26,7 @@ This page documents the CSAF folder structure in use and specifies which files a
 │   │   ├── changes.csv
 │   │   ├── csaf-feed-tlp-amber.json
 │   │   └── index.txt
-│   ├── green                           # PUBLIC
+│   ├── green                           # PUBLIC, optional: PROTECTED
 │   │   ├── 2018
 │   │   │   ├── green_3.json
 │   │   │   ├── green_3.json.asc

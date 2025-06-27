@@ -6,7 +6,7 @@ This page documents the CSAF folder structure in use and specifies which files a
 ```
 .
 ├── csaf
-│   ├── amber                          # PROTECTED
+│   ├── amber                          # PROTECTED (complete folder)
 │   │   ├── 2018
 │   │   │   ├── amber_3.json
 │   │   │   ├── amber_3.json.asc
@@ -26,7 +26,7 @@ This page documents the CSAF folder structure in use and specifies which files a
 │   │   ├── changes.csv
 │   │   ├── csaf-feed-tlp-amber.json
 │   │   └── index.txt
-│   ├── green                           # PUBLIC, optional: PROTECTED
+│   ├── green                           # PUBLIC, optional: PROTECTED (complete folder)
 │   │   ├── 2018
 │   │   │   ├── green_3.json
 │   │   │   ├── green_3.json.asc
@@ -49,7 +49,7 @@ This page documents the CSAF folder structure in use and specifies which files a
 │   ├── openpgp
 │   │   └── publickey.asc
 │   ├── provider-metadata.json        # PUBLIC
-│   ├── red                           # PROTECTED
+│   ├── red                           # PROTECTED (complete folder)
 │   │   ├── 2018
 │   │   │   ├── red_3.json
 │   │   │   ├── red_3.json.asc
@@ -70,7 +70,7 @@ This page documents the CSAF folder structure in use and specifies which files a
 │   │   ├── csaf-feed-tlp-red.json
 │   │   └── index.txt
 │   ├── service.json                   # PUBLIC
-│   └── white                          # PUBLIC
+│   └── white                          # PUBLIC (complete folder)
 │       ├── 2018
 │       │   ├── white_3.json
 │       │   ├── white_3.json.asc

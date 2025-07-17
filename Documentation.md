@@ -12,6 +12,7 @@ This section outlines the required server settings to achieve full CSAF complian
 | X      | Serve CSAF files with `Content-Type: application/json; charset=utf-8`                 | —        |          |
 |        | No redirects except 30x HTTP headers                                                  | 6        |          |
 | X      | Enable directory listings on CSAF folders                                             | 14       |          |
+|        | DNS config                                                                            | 10       |  postponed        |
 
 # Access Level Overview
 This subsection lists the relevant folders and files and marks whether each is publicly accessible or protected.

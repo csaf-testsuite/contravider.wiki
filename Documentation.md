@@ -4,15 +4,15 @@ This page documents the CSAF folder structure in use and specifies which files a
 # Server Configuration
 This section outlines the required server settings to achieve full CSAF compliance.
 
-| Status | Server configuration task                                                             | CSAF Req | Comments |
-|--------|---------------------------------------------------------------------------------------|----------|----------|
-| X      | Enforce HTTPS (TLS 1.2+, HSTS recommended)                                            | 3        |          |
-|        | Disable HTTP fallback / prevent mixed-content links                                   | 3        |          |
-|        | Require access control for TLP:AMBER / TLP:RED paths                                  | 5        | Chapter 5.2 "Media types" |
-| X      | Serve CSAF files with `Content-Type: application/json; charset=utf-8`                 | —        |          |
-|        | No redirects except 30x HTTP headers                                                  | 6        |          |
-| X      | Enable directory listings on CSAF folders                                             | 14       |          |
-|        | DNS config                                                                            | 10       |  postponed        |
+| Status | Task                                                            | CSAF Req | Comments                          |
+|--------|-----------------------------------------------------------------|----------|-----------------------------------|
+|        | Enforce HTTPS (TLS 1.2+, HSTS recommended)                      | 3        |                                   |
+|        | Disable HTTP fallback / prevent mixed-content links             | 3        |                                   |
+|        | Require access control for TLP:AMBER / TLP:RED                  | 5        | #PR 1                             |
+| X      | Serve CSAF files with `Content-Type: application/json; charset=utf-8` | —        | Chapter 5.2 “Media types”         |
+|        | No redirects except 30x HTTP headers                            | 6        |                                   |
+| X      | Enable directory listings on CSAF folders                       | 14       |                                   |
+|        | DNS config                                                      | 10       | postponed                         |
 
 # Access Level Overview
 This subsection lists the relevant folders and files and marks whether each is publicly accessible or protected.

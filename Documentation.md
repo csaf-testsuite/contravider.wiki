@@ -6,7 +6,7 @@ This section outlines the required server settings to achieve full CSAF complian
 
 | Status | Task                                                            | CSAF Req | Comments                          |
 |--------|-----------------------------------------------------------------|----------|-----------------------------------|
-|        | Enforce HTTPS (TLS 1.2+, HSTS recommended)                      | 3        |                                   |
+|        | Enforce HTTPS (TLS 1.2+, HSTS recommended)                      | 3        | #PR 2                             |
 |        | Disable HTTP fallback / prevent mixed-content links             | 3        |                                   |
 |        | Require access control for TLP:AMBER / TLP:RED                  | 5        | #PR 1                             |
 | X      | Serve CSAF files with `Content-Type: application/json; charset=utf-8` | —        | Chapter 5.2 “Media types”         |

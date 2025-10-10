@@ -6,13 +6,13 @@ This section outlines the required server settings to achieve full CSAF complian
 
 | Status | Task                                                            | CSAF Req | Comments                          |
 |--------|-----------------------------------------------------------------|----------|-----------------------------------|
-|        | Enforce HTTPS (TLS 1.2+, HSTS recommended)                      | 3        | #PR 2                             |
-|        | Disable HTTP fallback / prevent mixed-content links             | 3        |                                   |
+|        | Enforce HTTPS (TLS 1.2+, HSTS recommended)                      | 3        | postponed (maybe using reverse proxy), discussion needed, #PR 2 |
+|        | Disable HTTP fallback / prevent mixed-content links             | 3        | postponed, discussion needed      |
 |        | Require access control for TLP:AMBER / TLP:RED                  | 5        | #PR 1                             |
-| X      | Serve CSAF files with `Content-Type: application/json; charset=utf-8` | —        | Chapter 5.2 “Media types”         |
-|        | No redirects except 30x HTTP headers                            | 6        |  postponed, discussion needed                                 |
+| X      | Serve CSAF files with `Content-Type: application/json; charset=utf-8` | —        | Chapter 5.2 “Media types”   |
+|        | No redirects except 30x HTTP headers                            | 6        |  postponed, discussion needed     |
 | X      | Enable directory listings on CSAF folders                       | 14       |                                   |
-|        | DNS config                                                      | 10       | postponed                         |
+|        | DNS config                                                      | 10       | postponed, discussion needed      |
 
 # Access Level Overview
 This subsection lists the relevant folders and files and marks whether each is publicly accessible or protected.
